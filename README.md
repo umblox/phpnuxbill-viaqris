@@ -1,2 +1,2 @@
 # phpnuxbill-viaqris
-payment plugin for phpnxbill
+payment plugin for phpnxbill/system/paymentgateway/
